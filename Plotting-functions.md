@@ -12,6 +12,7 @@ Plot vertical profiles of different sizes at each station
 
 ### _plot_data_vs_depth.m_
 Waterfall plot of data that is intended to highlight vertical evolution of each profile.
+![](https://github.com/britairving/UVP_plots_basic/blob/master/wiki/plot_data_vs_depth_p16n_009_Abundance_102-203um.jpg)
 
 ### _plot_gridded_data_vs_depth_waterfall.m_
 ![](https://github.com/britairving/UVP_plots_basic/blob/master/wiki/plot_data_vs_depth_waterfall_p16n_2015_profile_evolution_of_Abundance_102-203um.jpg)
