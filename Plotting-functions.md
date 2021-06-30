@@ -24,4 +24,3 @@ Shown below is the 2d transect and is an example of how inaccurate bathymetry da
 ### _plot_3d_gridded_transect.m_
 ![](https://github.com/britairving/UVP_plots_basic/blob/master/wiki/plot_3d_gridded_transect_p16n_2015_3D_transect_Abundance_102-203um.jpg)
 
-%    evolution of each profile.
