@@ -13,18 +13,6 @@ Plot vertical profiles of different sizes at each station
 ### _plot_data_vs_depth.m_
 Waterfall plot of data that is intended to highlight vertical evolution of each profile.
 
-### _UVP_griddata.m_
-Grid input Nx1 data into NxM data matricies using Matlab's _griddata.m_ function.
-Allows more control of how data is gridded. See script documentation for more.
-```
-cfg.stophere = 1;         % 1 = stops at the end of the script and plots the gridded data so the user can see how the configuration options influence the visualization
-cfg.y_step   = 100;       % [meters] UVP data output in 5m bins from Ecotaxa
-cfg.y_start  = 0;         % [meters] depth of first vertical bin
-cfg.method   = 'natural'; % interpolation method 'natural','linear' or 'nearest'
-cfg.maskXbyZ = 1;         % 1 = masks interpolation over vast horizontal distances, 0 = no mask applied - will interpolate over everything
-cfg.scalexy  = 1;         % 1 = rescale axes so the x and y dimensions span a comparable range of values (useful for fixing horizontal streaking issues)
-cfg.finite   = 1;         % 1 = ignores all NaNs - may help solve poor gridding coverage
-```
 ### _plot_gridded_data_vs_depth_waterfall.m_
 ![](https://github.com/britairving/UVP_plots_basic/blob/master/wiki/plot_data_vs_depth_waterfall_p16n_2015_profile_evolution_of_Abundance_102-203um.jpg)
 
